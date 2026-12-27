@@ -4,7 +4,6 @@ I'm a high school senior in New York City passionate about computer science, wit
 
 - Started coding in 5th grade and have been expanding my skills over the past few years
 - Built and published Screens + Shots, a fully functional iOS app on the [App Store](https://apps.apple.com/us/app/screens-shots/id6755749446)
-<!-- - Attended Hack Club's [Parthenon hackathon](https://parthenon.hackclub.com/), organized [Campfire Long Island](https://campfire.hackclub.com/long-island), [Sunbeam NYC](https://sunbeam.hackclub.com/new-york-city), [Haven NYC](https://haven.hackclub.com/nyc), and organizing [Cocoa NYC](https://cocoa.hackclub.com/nyc) and [Uplink Nova](https://uplink.hackclub.com/) -->
 - Organizing Hack Club's [Uplink Nova](https://uplink.hackclub.com/) and [Cocoa NYC](https://cocoa.hackclub.com/nyc), organized [Haven NYC](https://haven.hackclub.com/nyc), [Sunbeam NYC](https://sunbeam.hackclub.com/new-york-city), and [Campfire Long Island](https://campfire.hackclub.com/long-island), and attended [Parthenon hackathon](https://parthenon.hackclub.com/)
 - Programming head for [FeMaidens](https://github.com/femaidens), my school's all-girls and gender-minorities FRC team
 - Director of Graphic Design for my school’s [AtomHacks Committee](https://www.atomhacks.org/)
